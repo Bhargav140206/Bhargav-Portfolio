@@ -1,20 +1,17 @@
-# BHARGAV.DEV
+# Bhargav Borgaonkar | Unity Game Developer
 
-Portfolio website of Bhargav Borgaonkar, Game Developer & Programmer.
+[View my portfolio](https://bhargav140206.github.io/Bhargav-Portfolio/) · [CV](https://bhargav140206.github.io/Bhargav-Portfolio/Bhargav_Borgaonkar_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/bhargav-borgaonkar-b75718220/)
 
-Live site: https://bhargav140206.github.io/
+I work with Unity and C# on gameplay systems, player controls and level design. I spent six months at Akiyam Solutions working on multiplayer gameplay for AstroBlaster.
 
-## What's in this repo
+[GitHub profile](https://github.com/Bhargav140206)
 
-- `index.html` – the whole website. The styles, scripts and project screenshots are all inside this one file.
-- `Bhargav_Borgaonkar_CV.pdf` – the resume linked from the site.
-- `og-image.png` – the preview image shown when the link is shared on LinkedIn, WhatsApp and similar apps.
+## Site files
 
-## Updating the site
+Open index.html in a browser. The content lives in index.html, the layout in portfolio.css, the navigation and downloads in portfolio.js and the landscape in valley.js. The original landmark SVGs supply the pixel art. No build step is required. Keep the page and assets together in the GitHub Pages publishing directory.
 
-Replace the files in this repo and commit. GitHub Pages republishes the site within a minute or two.
+The game screenshots come from the original portfolio. IBM Plex Sans is distributed under the SIL Open Font License in fonts/
 
-## Contact
+## Windows builds
 
-- Email: bhargavborgaonkar@gmail.com
-- LinkedIn: https://www.linkedin.com/in/bhargav-borgaonkar-b75718220/
+Awesome Game, The Stack and Knife Hit each use small static parts in chunks/ to stay within the individual file limit. The page verifies the SHA-256 hash of the combined ZIP and saves one Windows download. Use an HTTPS host or localhost for downloads. Rock Paper Scissors is a project showcase only.
