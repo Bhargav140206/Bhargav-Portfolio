@@ -139,10 +139,12 @@
 <section class="wrap" id="technical-art" aria-labelledby="art-title">
 <div class="section-head"><h2 id="art-title">Technical Art</h2><a class="link" href="corridor.webp">Full image ↗</a></div>
 <a href="corridor.webp"><img src="corridor.webp" width="1902" height="886" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px;margin:1.5rem 0" alt="An overhead light illuminates two striped posts and a painted line leading into a dark industrial corridor."></a>
-<div class="split" style="margin:2rem 0 4rem"><div><h3>Industrial corridor</h3><p class="company">Lighting and environment study</p><a class="link" href="https://github.com/Bhargav140206/Technical_Art_Project"><svg aria-hidden="true"><use href="#github"/></svg>View project on GitHub ↗</a></div>
+<div class="split" style="margin:2rem 0 4rem"><div><h3>Industrial corridor</h3><p class="company">Unity 6.3 · Universal Render Pipeline (URP)</p><a class="link" href="https://github.com/Bhargav140206/Technical_Art_Project"><svg aria-hidden="true"><use href="#github"/></svg>View Unity project on GitHub ↗</a></div>
 <div><p>I wanted to see how dark I could make this corridor before the route became hard to follow. The tricky part was keeping the far end mysterious while giving you a reason to walk towards it.</p>
 <p>The nearest lamp lights up the floor between the striped posts. From there, the painted line leads into shadow. Look further down the hall and you’ll see a faint red glow under the next light. That’s the detail I want you to notice just before you step out of the bright patch.</p>
-<p>I made a standalone build so I could walk through the scene and judge the lighting from the player’s point of view.</p></div></div>
+<h3>How far should shadows reach?</h3>
+<p>Look at the shadows under the two striped posts, then follow the floor line towards the second lamp. Those are the two places I’d compare when switching quality settings. I want the posts to feel grounded and the passage to keep its depth.</p>
+<p>The <a class="link" href="https://github.com/Bhargav140206/Technical_Art_Project/blob/main/Assets/URPDefaultResources/Low.asset">Low preset</a> draws shadows up to 20 units away with a 1024 × 1024 main light shadow map. The <a class="link" href="https://github.com/Bhargav140206/Technical_Art_Project/blob/main/Assets/URPDefaultResources/High.asset">High preset</a> doubles the distance to 40 units and uses a 2048 × 2048 map. That lets shadows extend further down the corridor at a higher rendering cost.</p></div></div>
 </section>
 <section id="experience"><div class="wrap">
 
